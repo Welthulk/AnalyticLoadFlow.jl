@@ -190,6 +190,12 @@ Schmitz, U.
 AnalyticLoadFlow.jl
 https://github.com/SOPTIM/AnalyticLoadFlow.jl
 
+## Development and maintenance
+
+AnalyticLoadFlow.jl is developed and maintained by Udo Schmitz. Every change is reviewed, tested and released by the maintainer, who understands the code and is responsible for it.
+
+AI coding tools are used as an aid during development. Substantial parts of the code were written with their assistance. No change enters a release without human review.
+
 ## License 
 
 Source code license: Apache-2.0. Refer to `LICENSE` for the full license text.

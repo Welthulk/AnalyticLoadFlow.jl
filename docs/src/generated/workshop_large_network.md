@@ -8,9 +8,6 @@ EditURL = "../../lit/workshop_large_network.jl"
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SOPTIM/AnalyticLoadFlow.jl/blob/main/notebooks/workshop_large_network.ipynb)
 
-> **Note:** This workshop was created with AI assistance and is reviewed
-> and curated by the maintainer; it is not a fully machine-generated text.
-
 The PEGASE cases are fictitious but realistic European transmission
 networks (380/220 kV) distributed with MATPOWER under CC BY 4.0
 ([Josz et al., 2016](https://arxiv.org/abs/1603.01533)). `case2869pegase`

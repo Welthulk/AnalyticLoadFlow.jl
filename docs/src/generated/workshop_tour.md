@@ -8,9 +8,6 @@ EditURL = "../../lit/workshop_tour.jl"
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SOPTIM/AnalyticLoadFlow.jl/blob/main/notebooks/workshop_tour.ipynb)
 
-> **Note:** This workshop was created with AI assistance and is reviewed
-> and curated by the maintainer; it is not a fully machine-generated text.
-
 The Analytic Power Series Load Flow (APSLF) does not iterate. It embeds the
 load-flow problem into a family of problems with a parameter $s$, computes
 the bus voltages as a power series in $s$, and evaluates that series at

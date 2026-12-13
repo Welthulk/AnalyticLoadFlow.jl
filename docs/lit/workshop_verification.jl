@@ -23,9 +23,6 @@
 #
 # [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SOPTIM/AnalyticLoadFlow.jl/blob/main/notebooks/workshop_verification.ipynb)
 #
-# > **Note:** This workshop was created with AI assistance and is reviewed
-# > and curated by the maintainer; it is not a fully machine-generated text.
-#
 # Version 1.7 of the theory article corrected the right-hand side of the
 # recursion: it needs the reflected reciprocal $\overline{W^{(n-1)}}$, not
 # $W^{(n-1)}$ (Section 2.4). The same error was in the solver, hidden by the

@@ -23,9 +23,6 @@
 #
 # [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SOPTIM/AnalyticLoadFlow.jl/blob/main/notebooks/workshop_pst.ipynb)
 #
-# > **Note:** This workshop was created with AI assistance and is reviewed
-# > and curated by the maintainer; it is not a fully machine-generated text.
-#
 # A transformer enters the Y-bus through a complex tap $t = a\,e^{j\varphi}$.
 # The ratio $a$ moves voltage, the phase shift $\varphi$ moves active power.
 # For the series recursion of APSLF a phase-shifting transformer (PST) is
